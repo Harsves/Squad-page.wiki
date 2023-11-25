@@ -1,0 +1,1 @@
+[Klik hier voor onze kampvuur sessie](https://github.com/JalalToufik/S3-squad-page/wiki/7.-Kampvuursessie-Feedback)
