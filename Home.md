@@ -1,1 +1,1 @@
-Welcome to the Squad-page wiki!
+De squad page is een team opdracht. Hier staat uitgelegd wat ik heb gedaan.
